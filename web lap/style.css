@@ -1,0 +1,102 @@
+h2{
+    text-decoration:underline dashed;
+    font-size :30px;
+    font-style: italic;
+    font-weight: 500;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-variant: small-caps;
+    color: rgba(180, 60, 180, 0.5);
+    border-top: solid 4px blanchedalmond;
+    border-left: solid 4px blanchedalmond;
+    border-right: solid 4px black;
+    border-bottom: solid 4px black;
+    padding: 3px 3px 8px 8px;
+    margin:40px 20px 9px 30px;
+}
+
+
+.class1{
+    color:blueviolet;
+}
+
+a:link{
+    text-decoration:none ;
+    color:aquamarine;
+}
+
+a:visited{
+    text-decoration:none ;
+    color:rebeccapurple;
+
+}
+a:hover{
+    color:aqua;
+    font-size:22px;
+
+}
+
+a:active{
+    text-decoration:underline ;
+    color:blue;
+}
+
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAzud6yo7AYpnjID4qvPw_6uOY0_9IruMr9A&s);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+code{
+    display: none;
+}
+
+.overflow {
+    border:solid black 4px;
+    width: 300px;
+    height: 150px;
+    overflow: auto;
+}
+.container{
+    background-color: rgb(143, 127, 158);
+    margin:10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap ;
+    height: 400px;
+    justify-content: space-evenly;
+    align-items: start;
+
+}
+
+.child1{
+    background: green;
+    margin:10px;
+}
+
+.child2{
+    background: blue;
+    margin:10px;
+}
+
+.child3{
+    background: pink;
+    margin:10px;
+}
+
+.child4{
+    background: rgb(255, 0, 217);
+    margin:10px;
+}
+
+.container div {
+    margin:10px;
+    background-color: azure;
+    width: 100px;
+    height:100px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
